@@ -66,4 +66,4 @@ The longer version is in the [manifesto](https://www.lyfie.org/manifesto/).
 
 Bug reports, docs fixes and ideas all count. Look for a [good first issue](https://github.com/search?q=org%3Alyfie-org+label%3A%22good+first+issue%22+state%3Aopen&type=issues), say hello on [Discord](https://discord.gg/KQNsjGAUUz), or read [how to contribute](https://www.lyfie.org/contribute/).
 
-<sub>Lyfie's projects are vibe-coded: designed, tested and steered by a person, with AI coding assistants writing most of the code.</sub>
+<sub>Built with love by developers, with AI assistance. [How it's made](https://www.lyfie.org/manifesto/#how-its-made)</sub>
